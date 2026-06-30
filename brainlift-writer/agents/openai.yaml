@@ -1,0 +1,4 @@
+interface:
+  display_name: "BrainLift Writer"
+  short_description: "Write structured BrainLifts"
+  default_prompt: "Use $brainlift-writer to draft a BrainLift from my notes."

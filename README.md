@@ -1,5 +1,7 @@
 # BrainLift Writer Skill
 
+![BrainLift Writer Skill banner](assets/brainlift-writer-banner.png)
+
 BrainLift Writer is an AI-agnostic skill for turning research, notes, and rough thinking into a structured BrainLift: a reusable context document that helps any AI model understand the author's mental model quickly.
 
 It is based on the BrainLift pattern of moving from purpose and scope to DOK 2 knowledge trees, DOK 3 insights, and DOK 4 spiky points of view.
@@ -16,6 +18,8 @@ It is based on the BrainLift pattern of moving from purpose and scope to DOK 2 k
 
 ```text
 brainlift-writer-skill/
+|-- assets/
+|   `-- brainlift-writer-banner.png
 |-- brainlift-writer/
 |   |-- SKILL.md
 |   |-- agents/
